@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wellington | Sites e sistemas</title>
+<meta name="description" content="Sites para negócios, sistemas e bolões feitos por Wellington e amigos.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  // aplica o tema antes de desenhar a página, para não piscar
+  let salvo; try { salvo = localStorage.getItem('tema'); } catch {}
+  document.documentElement.dataset.tema = salvo || (matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro');
+</script>
+</head>
+<body>
+<div class="barra">
+  <a class="marca" href="#"><img src="favicon.svg" alt="" width="32" height="32">Wellington</a>
+  <button id="tema" type="button"></button>
+</div>
+<header>
+  <h1>Sites e sistemas que já estão no ar</h1>
+  <p>Cardápios digitais, sites para pequenos negócios e aplicativos feitos por mim e pelos amigos.</p>
+  <div class="contato">
+    <a class="principal" href="https://www.instagram.com/wellingtondevv/" target="_blank" rel="noopener">Falar no Instagram</a>
+    <a href="https://github.com/wellingtontests" target="_blank" rel="noopener">Ver GitHub</a>
+  </div>
+  <nav id="filtros" aria-label="Filtrar por assunto"></nav>
+</header>
+<main id="lista"></main>
+<footer>
+  <span>Organizado por Wellington</span>
+  <span><a href="https://www.instagram.com/wellingtondevv/" target="_blank" rel="noopener">@wellingtondevv</a> <a href="https://github.com/wellingtontests" target="_blank" rel="noopener">GitHub</a></span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
