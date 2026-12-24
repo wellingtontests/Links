@@ -4,7 +4,7 @@ const sites = [
   {grupo:'negocios', nome:'Burger House', url:'https://cardapiodigitaweb.netlify.app/', texto:'Cardápio digital com pedido pelo WhatsApp.'},
   {grupo:'negocios', nome:'Monalisa Melo Caseirinhos', url:'https://monalisamelocaseirinhos.github.io/Monalisa---Caseirinhos/', texto:'Biscoitinhos amanteigados personalizados.', img:'img/monalisa.jpg'},
   {grupo:'negocios', nome:'Petshop PP', url:'https://petshop-pp.netlify.app/', texto:'Site de petshop.'},
-  {grupo:'dinheiro', nome:'Meu Caixa', url:'https://meu-caixa-swart.vercel.app/', texto:'Controle de receitas, despesas e cartões.'},
+  {grupo:'dinheiro', nome:'Meu Caixa', url:'https://wellingtondevv.github.io/Meu-Caixa/', texto:'Controle de receitas, despesas e cartões.'},
   {grupo:'pelada', nome:'Meu Futebol', url:'https://wellingtontests.github.io/Estatistics/', texto:'Registro de jogos, estatísticas e calendário.', img:'img/meufutebol.jpg'},
   {grupo:'pelada', nome:'Boleirada', url:'https://boleirada-one.vercel.app/#/auth', texto:'App para organizar as peladas.'},
   {grupo:'pelada', nome:'Futzin', url:'https://fut-jade.vercel.app/', texto:'O racha da galera.'},
